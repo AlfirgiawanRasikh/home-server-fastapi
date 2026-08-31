@@ -17,7 +17,7 @@ app.include_router(notes_router)
 @app.get("/", tags=["System"])
 def root():
     return {
-        "message": "FastAPI berhasil berjalan di home server"
+        "message": "FastAPI berhasil dideploy dari GitHub"
     }
 
 
